@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+.env
+mysql_previous_logs_export/
